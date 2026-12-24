@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="540" viewBox="0 0 1000 540" role="img" aria-labelledby="title">
+<title id="title">Logical bench arrangement, not a wiring specification</title>
+<rect width="1000" height="540" rx="20" fill="#101b29"/>
+<g font-family="system-ui,Arial,sans-serif" fill="#e5edf8">
+<text x="36" y="46" font-size="29" font-weight="700">Bench architecture</text>
+<text x="36" y="74" font-size="17" fill="#a4b7ce">Conceptual only · separate supplies · no verified physical pad map</text>
+<g stroke="#506982" stroke-width="2" fill="#1b2b3c">
+<rect x="36" y="116" width="250" height="122" rx="14"/><rect x="370" y="116" width="250" height="122" rx="14"/>
+<rect x="710" y="116" width="254" height="122" rx="14"/>
+<rect x="370" y="330" width="250" height="120" rx="14"/><rect x="710" y="330" width="254" height="120" rx="14"/>
+</g>
+<g font-size="22" font-weight="650">
+<text x="54" y="149">Host computer</text><text x="388" y="149">ESP32 DAP</text><text x="728" y="149">Watch PCB</text>
+<text x="388" y="364">FT232R USB UART</text><text x="728" y="364">Original battery</text>
+</g>
+<g font-size="15" fill="#a4b7ce">
+<text x="54" y="179">pyOCD / RFP CLI</text><text x="54" y="202">USB supplies adapters</text>
+<text x="388" y="179">Wireless transport</text><text x="388" y="202">Verified on reference setup</text>
+<text x="728" y="179">CW3481-family candidate</text><text x="728" y="202">Protected access unresolved</text>
+<text x="388" y="394">Alternative serial transport</text><text x="388" y="417">Target response not verified</text>
+<text x="728" y="394">Independent supply</text><text x="728" y="417">No adapter supply connection</text>
+</g>
+<g fill="none" stroke-width="3">
+<path d="M286 177 H370" stroke="#77baff"/>
+<path d="M620 177 H710" stroke="#71d3b1"/>
+<path d="M162 238 V390 H370" stroke="#77baff" stroke-dasharray="7 7"/>
+<path d="M620 390 H665 V207 H710" stroke="#e7b76c" stroke-dasharray="8 8"/>
+<path d="M837 330 V238" stroke="#b098ed"/>
+</g>
+<g font-size="14" font-weight="600">
+<text x="296" y="164" fill="#77baff">Network</text><text x="631" y="164" fill="#71d3b1">SWD</text>
+<text x="185" y="379" fill="#77baff">USB</text><text x="631" y="282" fill="#e7b76c">SCI</text>
+<text x="849" y="284" fill="#b098ed">Power</text>
+</g>
+<text x="36" y="493" font-size="15" fill="#d0dfed">Verified common ground and appropriate signal-level compatibility required for real tests.</text>
+<text x="36" y="517" font-size="15" fill="#a4b7ce">Use SWD or SCI separately; no speculative pad connections or power bridging.</text>
+</g></svg>

@@ -1,0 +1,10 @@
+label,role_or_hypothesis,confidence,evidence,notes
+T1,SWCLK,observed,responding SWD session,SCI transmit is candidate based on pin multiplexing; UART not independently confirmed
+T2,SWDIO,observed,responding SWD session,SCI receive is candidate based on pin multiplexing; UART not independently confirmed
+F5,reset-like,observed,watch time reinitialization on test,voltage droop also observed; characterize before relying on reset domain
+F6,possible mode signal,unknown,high idle voltage and test caused no verified serial entry,do not label as confirmed MD
+F1,unknown,unknown,near zero voltage reported,not proven ground
+F2,unknown,unknown,approximately 0.077 V reported,not proven ground
+F3,unknown,unknown,approximately 0.077 V reported,not proven ground
+F4,unknown,unknown,near zero voltage reported,not proven ground
+B6,ground candidate from comparison,inferred,independent GBD-200 map identifies B6 as ground,bench used verified board ground; confirm individual board continuity with power removed

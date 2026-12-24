@@ -1,0 +1,62 @@
+HISTORICAL USER-REPORTED EXCERPTS (redacted/abridged)
+No original timestamps, hostnames, serial identifiers, MAC addresses, Wi-Fi details or application-specific outputs.
+
+[E01/E02: emulator]
+SUCCESS: Native ARM code executed.
+Compiled Cortex-M0+ program: 1079 bytes
+Native ARM renderer returned
+MLCD: 176/176 rows received
+Framebuffer: 3872 bytes; exact match
+SUCCESS: [application-specific output path removed]
+
+[E07: early target probe]
+Released: G25=1 G26=1 (input levels, floating without pull-ups)
+ACK=0x7 (invalid/no reply); stopped.
+Half-cycle delay: 50 us; target sense=ON
+ACK=0x7 (invalid/no reply); stopped.
+Half-cycle delay: 5 us; target sense=ON
+ACK=0x7 (invalid/no reply); stopped.
+
+[E08: synthetic peer; NO WATCH]
+PASS: 184 clocks, correct request, fake ID 0x1A2B3C4D sent.
+ACK=0x1 DPIDR=0x1A2B3C4D parity=OK
+(Observed at nominal 10 and 100 kHz; fake IDs are test data.)
+
+[E10: USB UART loopback]
+TX: b'GBX100-UART-TEST'
+RX: b'GBX100-UART-TEST'
+PASS
+
+[E11: wireless probe]
+Probe/Board: windowsair ESP wireless DAP
+Target: n/a
+Connected to CoreSightTarget [no init mode]
+Transfer failed: Unexpected ACK value (0) returned by probe
+
+[E12: SWD target returned values]
+DP register 0x0 = 0x5ba02477
+AP register 0xfc = 0x74770001
+AP register 0x10000fc = 0x44770002
+AP#0 IDR = 0x74770001
+Transfer failed: Memory transfer fault @ 0xe000ed00-0xe000ed03
+AP#1 IDR = 0x44770002
+80000400:  00000002
+AP register 0x0 = 0x43000012
+
+[E13: RFP CLI]
+Renesas Flash Programmer CLI V1.18.0
+Module Version: V3.25.00.000
+Package Version: V3.25.00 [1 Oct 2026]
+Device list includes RE
+Interface: 2 wire UART
+Connecting the target device
+[Error] E3000105: The device is not responding.
+Disconnecting the tool
+
+[E15: passive activity monitor]
+Waiting for UART activity...
+Signal edges: 20
+Signal edges: 40
+...
+Signal edges: 200
+(Outgoing signal measured at a bench junction; no verified target reply.)

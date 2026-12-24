@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="465" viewBox="0 0 1000 465" role="img" aria-labelledby="title">
+<title id="title">Research interface map, conceptual diagram</title>
+<rect width="1000" height="465" rx="20" fill="#101b29"/>
+<g font-family="system-ui,Arial,sans-serif" fill="#e5edf8">
+<text x="32" y="44" font-size="29" font-weight="700">CW3481 research map</text>
+<text x="32" y="72" font-size="17" fill="#a4b7ce">Logical relationships only · not a physical schematic</text>
+<rect x="365" y="120" width="272" height="176" rx="15" fill="#23374d" stroke="#6b8eb0" stroke-width="2"/>
+<text x="385" y="155" font-size="24" font-weight="700">Main MCU</text>
+<text x="385" y="181" font-size="17">Renesas RE01 candidate</text>
+<text x="385" y="215" font-size="15" fill="#b9c9dd">Debug port responds</text><text x="385" y="241" font-size="15" fill="#e7b76c">System access unverified</text><text x="385" y="269" font-size="15" fill="#a4b7ce">Exact SKU still inferred</text>
+<g fill="#1b2b3c" stroke="#506982" stroke-width="2"><rect x="30" y="119" width="259" height="118" rx="12"/><rect x="711" y="119" width="259" height="118" rx="12"/><rect x="711" y="275" width="259" height="106" rx="12"/><rect x="30" y="275" width="259" height="106" rx="12"/></g>
+<g font-size="20" font-weight="650"><text x="48" y="150">Debug interface</text><text x="729" y="150">Monochrome MIP</text><text x="729" y="306">BLE component</text><text x="48" y="306">Programming path</text></g>
+<g font-size="15" fill="#a4b7ce"><text x="48" y="178">DP / AP responses</text><text x="48" y="201">Observed on specimen</text><text x="729" y="178">176 × 176 model</text><text x="729" y="201">Physical protocol unknown</text><text x="729" y="334">DA14531 candidate</text><text x="729" y="357">Not fully identified here</text><text x="48" y="334">UART signature timeout</text><text x="48" y="357">Mode/policy unresolved</text></g>
+<g stroke-width="3" fill="none"><path d="M289 177 H365" stroke="#71d3b1"/><path d="M637 177 H711" stroke="#9eabc0" stroke-dasharray="7 6"/><path d="M637 252 H671 V328 H711" stroke="#9eabc0" stroke-dasharray="7 6"/><path d="M289 328 H331 V252 H365" stroke="#e7b76c" stroke-dasharray="7 6"/></g>
+<text x="32" y="425" font-size="16" fill="#71d3b1">Solid = observed communication</text><text x="365" y="425" font-size="16" fill="#a4b7ce">Dashed = candidate relationship / unresolved path</text>
+</g></svg>

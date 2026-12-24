@@ -1,0 +1,30 @@
+filename,bytes,sha256,source_context,distribution
+E2Lite_RE01.env,378,2e4243fc6a34ffa870a3ca641e33dbcf416e028c11af58e23a3571c45b2fd60f,IAR/Renesas device-support assets supplied from installation,link/inventory only; not bundled
+E2OB_RE01.env,390,f21ede055c8497ca05a7aba817aaf0b911bb1f4c1fe428a49f9a8b486c7ae12e,IAR/Renesas device-support assets supplied from installation,link/inventory only; not bundled
+E2_RE01.env,414,722b66ebe893a26f644b6f494bd2b35517d979abe41e818d74256b17d5976b81,IAR/Renesas device-support assets supplied from installation,link/inventory only; not bundled
+FlashR7F0E01x.mac,3241,80c9f470a7b3d0ad0e7692a577e9472a69df3999d754cd94a14cd46d90688bda,IAR/Renesas device-support assets supplied from installation,link/inventory only; not bundled
+FlashR7F0E01x.out,28964,7af4b94ab48ac19b35c8a8babbcb4c5bb5df52419ec7c208ec9f9003ed8b8e43,IAR/Renesas device-support assets supplied from installation,link/inventory only; not bundled
+FlashR7F0E01x_1500KB.board,425,284af7695ad15066e8d7ad2a7d4dd7bc302580434a2026b1d6fc976c4b1f13a5,IAR/Renesas device-support assets supplied from installation,link/inventory only; not bundled
+FlashR7F0E01x_1500KB.flash,366,2d410aa842d24353ceaf73de5b02c3b76c34767245e5cf4c6fe1df87cbc8cc69,IAR/Renesas device-support assets supplied from installation,link/inventory only; not bundled
+FlashRE01_1500KB_QSPI.board,584,f21f1422e7376f6ddb9ff543ac4a8936b00881bc6f42088dbb54599628d57406,IAR/Renesas device-support assets supplied from installation,link/inventory only; not bundled
+FlashRE01_1500KB_QSPI.flash,383,78118674154cfaa98581dac2ce9aaf2c3084e27374a9133d49cda8fc64a9fc13,IAR/Renesas device-support assets supplied from installation,link/inventory only; not bundled
+FlashRE01_1500KB_QSPI.mac,18481,7c9bc73d1ff932e87537a1697adced22137b581d11d822250bad4d850a6e60f1,IAR/Renesas device-support assets supplied from installation,link/inventory only; not bundled
+FlashRE01_1500KB_QSPI.out,29992,ad41414adc6f1ffc95a726a6b6df6e073fb77db89601d97d6f748390255f51aa,IAR/Renesas device-support assets supplied from installation,link/inventory only; not bundled
+R7F0E017.dbg,1062,e399640e60c5147cb4514416f8c56233caa0daf07e9cfca873c3a41f907039b5,IAR/Renesas device-support assets supplied from installation,link/inventory only; not bundled
+R7F0E017D.mbl,1763,1123befa0305d15bd6c4caf00fd72e249b473165cbf116abbe9edde983ac512b,IAR/Renesas device-support assets supplied from installation,link/inventory only; not bundled
+R7F0E017D.mcu,472,222af809dee618f3e72776c580b3d6df461226ccdf3af08ace70c385f3e2a837,IAR/Renesas device-support assets supplied from installation,link/inventory only; not bundled
+R7F0E017D2DBN.ddf,1415,07c0e6aa0427a96dbf7b8763323e14faeebcf7c015b3da890cd99b814fd3a426,IAR/Renesas device-support assets supplied from installation,link/inventory only; not bundled
+R7F0E017D2DBN.i79,592,6852d2c3b48ad979444f094f6d41235793ade9475d2b869bb1ec045f501be572,IAR/Renesas device-support assets supplied from installation,link/inventory only; not bundled
+R7F0E017D2DBN.menu,198,a9b2b604af8e866101bca345c93bfc074f36edd7a05b8712e9741c659a998840,IAR/Renesas device-support assets supplied from installation,link/inventory only; not bundled
+R7F0E01x.dmac,2972,db26def0f702241c352e58703eb378cfecad78fe548fbb27b52e7ca185f15d8d,IAR/Renesas device-support assets supplied from installation,link/inventory only; not bundled
+R7FA0E107.h,472158,77435d021bb4fd9e8f7f71df4a7d65c81089c5f5c5402cf0ec314a7a47a9efe3,IAR/Renesas device-support assets supplied from installation,link/inventory only; not bundled
+RE01B_1500KB.h,1355773,6683981398d645fb9532712a7422258b89a41e56922239051a1761427b77d9b4,IAR/Renesas device-support assets supplied from installation,link/inventory only; not bundled
+RE01B_1500KB.svd,2368005,63afe5d579d27529b2ef1873ad96edc1ed8b9cfc381d17bf328422afcd9d5a2c,IAR/Renesas device-support assets supplied from installation,link/inventory only; not bundled
+RE01_1500KB.h,2476923,da2554d221859a2f4758d480d62fee6e3e39da43b8736795c8efcfe0db0d4410,IAR/Renesas device-support assets supplied from installation,link/inventory only; not bundled
+RE01_1500KB.svd,3518957,e56603553ed86a44ec66b035d1917c9cf1cc9e59dccd01e44128652605d3459c,IAR/Renesas device-support assets supplied from installation,link/inventory only; not bundled
+SOTB_CODE_1.5M.mbl,259,8a5339f55121d51795520ce6afea443d56be68c851a80ae3ad4ed273d02b1ff5,IAR/Renesas device-support assets supplied from installation,link/inventory only; not bundled
+SOTB_DATA_0K.mbl,254,53bff8c48c885510ba354a614e57a2cbc8a8bb86d5673f438e63bd84ea2fb564,IAR/Renesas device-support assets supplied from installation,link/inventory only; not bundled
+SOTB_Extra.mbl,370,dad8e9e037a976cba551869a55011bcffed0b90cc1d5acb965d92a82c7823605,IAR/Renesas device-support assets supplied from installation,link/inventory only; not bundled
+r01ds0363ej0100re011500kb.pdf,1574843,ec9e33f98db497071abe8c3b98bb0de30bd402620ca6e1686b39aeb7d2e49a6f,Renesas RE01 datasheet; cover Rev.1.10,link/inventory only; not bundled
+rfp-cli.md,48367,c00a549e47c091d1563540058dc964be30d8923e281a6f7910f57d25fc640be7,Renesas programming tool documentation,link/inventory only; not bundled
+rpe.md,2334,bccbd2549b7add426a5921f50b78b95ab24aa8d57a897bc6890111124bca3385,Renesas programming tool documentation,link/inventory only; not bundled
